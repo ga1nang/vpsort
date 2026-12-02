@@ -176,3 +176,10 @@ outputs/
 *.urdf
 *.xml
 *.part
+
+### Local vpsort project data ###
+datasets/
+models/
+vpsort/labels/frames/
+vpsort/labels/review/
+vpsort/labels/refs/
