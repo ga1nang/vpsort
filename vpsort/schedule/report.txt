@@ -1,0 +1,46 @@
+Items: 12 | items per scene: 6 | batches: 2 | episodes: 240
+
+Picks per item x bin x batch
+item            b1:W b1:B  b2:W b2:B  total W/B
+paper_receipt       5    5      5    5     10/10
+folded_carton       5    5      5    5     10/10
+plastic_bag         5    5      5    5     10/10
+stained_paper       5    5      5    5     10/10
+plastic_cap         5    5      5    5     10/10
+paper_bag           5    5      5    5     10/10
+metal_cap           5    5      5    5     10/10
+eraser              5    5      5    5     10/10
+sponge              5    5      5    5     10/10
+rubber_handle       5    5      5    5     10/10
+nail_clippers       5    5      5    5     10/10
+cable               5    5      5    5     10/10
+
+Pick position per item (counts for positions 1..N), per batch | total
+paper_receipt   2 2 1 1 2 2 | 2 1 2 2 2 1 | 4 3 3 3 4 3
+folded_carton   2 1 2 1 2 2 | 1 2 2 2 1 2 | 3 3 4 3 3 4
+plastic_bag     2 1 2 2 2 1 | 2 2 1 2 1 2 | 4 3 3 4 3 3
+stained_paper   1 1 2 2 2 2 | 2 2 1 2 1 2 | 3 3 3 4 3 4
+plastic_cap     2 2 1 2 1 2 | 1 2 2 2 2 1 | 3 4 3 4 3 3
+paper_bag       2 2 2 1 1 2 | 2 1 2 2 2 1 | 4 3 4 3 3 3
+metal_cap       1 2 2 1 2 2 | 2 2 1 2 2 1 | 3 4 3 3 4 3
+eraser          2 2 1 2 1 2 | 1 2 2 1 2 2 | 3 4 3 3 3 4
+sponge          1 2 2 2 2 1 | 2 1 2 1 2 2 | 3 3 4 3 4 3
+rubber_handle   2 1 2 2 2 1 | 1 2 2 2 1 2 | 3 3 4 4 3 3
+nail_clippers   2 2 1 2 2 1 | 2 1 2 1 2 2 | 4 3 3 3 4 3
+cable           1 2 2 2 1 2 | 2 2 1 1 2 2 | 3 4 3 3 3 4
+  batch 1: item x position count min 1, max 2
+  batch 2: item x position count min 1, max 2
+  total: item x position count min 3, max 4
+
+White picks per pick position (per batch)
+  batch 1: pos1: 10/20  pos2: 10/20  pos3: 10/20  pos4: 10/20  pos5: 10/20  pos6: 10/20
+  batch 2: pos1: 10/20  pos2: 10/20  pos3: 10/20  pos4: 10/20  pos5: 10/20  pos6: 10/20
+
+Co-occurrence (times two items share a scene)
+  batch 1: min 4, max 5, histogram {4: 30, 5: 36}
+  batch 2: min 4, max 5, histogram {4: 30, 5: 36}
+  total:   min 8, max 10, histogram {8: 2, 9: 56, 10: 8}
+
+White picks per scene
+  batch 1: {3: 20} (white count: scenes)
+  batch 2: {3: 20} (white count: scenes)
