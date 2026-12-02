@@ -1,0 +1,6 @@
+{
+  "_note": "Scene-camera values used for batch 1 (locked 29 Nov ~00:55 on the brown mat, room lights as for scenes b1-s00..s02). Apply with camera_check.py --fixed.",
+  "exposure_time_absolute": 300,
+  "gain": 115,
+  "white_balance_temperature": 4700
+}
