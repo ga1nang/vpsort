@@ -1,0 +1,7 @@
+{
+  "_note": "Visual-prompt marker drawn on the scene camera image (RGB). Used by tools/markers.py for training data AND at run time; never change it after training.",
+  "color_rgb": [255, 0, 255],
+  "ring_radius": 28,
+  "ring_thickness": 3,
+  "dot_radius": 3
+}
