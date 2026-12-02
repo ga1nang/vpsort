@@ -1,0 +1,10 @@
+warning: `VIRTUAL_ENV=/home/ga1nang/Career/interesting works/so-101-setup/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights:  49%|████▉     | 241/489 [00:00<00:00, 2398.29it/s]Loading weights: 100%|██████████| 489/489 [00:00<00:00, 3094.94it/s]
+Reducing the number of VLM layers to 16 ...
+config: train_expert_only True | freeze_vision_encoder True | dtype None | use_amp False | chunk_size 50 | n_action_steps 50 | empty_cameras 0
+trainable dtypes: {torch.bfloat16: 129, torch.float32: 26} (99.9 M params)
+frozen dtypes: {torch.bfloat16: 345}
+action expert dtypes: {torch.bfloat16: 129, torch.float32: 16}
+VERDICT: BF16 PRESENT -> fp32 fix needed

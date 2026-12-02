@@ -1,0 +1,12 @@
+vp_marked_360: 360 episodes, 128638 frames, fps 30, 2.2G
+  cameras/codec: {'observation.images.scene': 'h264', 'observation.images.wrist': 'h264'}, state (6,), action (6,)
+  tasks: ['Pick the marked item and place it in the black bin', 'Pick the marked item and place it in the white bin']
+  all  : 360 episodes, 128638 frames
+  white: 180 episodes, 66409 frames
+  black: 180 episodes, 62229 frames
+vp_e2e_360: 180 episodes, 64366 frames, fps 30, 1.1G
+  cameras/codec: {'observation.images.scene': 'h264', 'observation.images.wrist': 'h264'}, state (6,), action (6,)
+  tasks: ['Pick an item and place it in the correct bin']
+  all  : 180 episodes, 64366 frames
+  white:  90 episodes, 33054 frames
+  black:  90 episodes, 31312 frames

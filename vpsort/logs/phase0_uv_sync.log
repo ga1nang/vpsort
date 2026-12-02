@@ -1,0 +1,27 @@
+warning: `VIRTUAL_ENV=/home/ga1nang/Career/interesting works/so-101-setup/.venv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+Resolved 342 packages in 22ms
+Downloading tokenizers (3.2MiB)
+Downloading transformers (12.4MiB)
+   Building docopt==0.6.2
+ Downloaded tokenizers
+      Built docopt==0.6.2
+ Downloaded transformers
+Prepared 7 packages in 1.13s
+Installed 16 packages in 30ms
+ + annotated-doc==0.0.5
+ + annotated-types==0.8.0
+ + docopt==0.6.2
+ + markdown-it-py==4.2.0
+ + mdurl==0.1.2
+ + num2words==0.5.14
+ + pydantic==2.14.3
+ + pydantic-core==2.50.4
+ + pygments==2.21.0
+ + regex==2026.11.9
+ + rich==15.0.0
+ + shellingham==1.5.4
+ + tokenizers==0.23.3
+ + transformers==5.22.2
+ + typer==0.29.0
+ + typing-inspection==0.4.5
+
