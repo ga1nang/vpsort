@@ -1,0 +1,4 @@
+{
+  "_note": "Mat area in the 640x480 scene image (x, y), without the bins on the left. Search area for segment.py.",
+  "polygon": [[216, 50], [640, 52], [640, 312], [505, 318], [208, 344]]
+}
