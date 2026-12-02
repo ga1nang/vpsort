@@ -183,3 +183,4 @@ models/
 vpsort/labels/frames/
 vpsort/labels/review/
 vpsort/labels/refs/
+vpsort/videos/*.mp4
