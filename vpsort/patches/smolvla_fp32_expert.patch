@@ -1,0 +1,18 @@
+diff --git a/src/lerobot/policies/smolvla/smolvlm_with_expert.py b/src/lerobot/policies/smolvla/smolvlm_with_expert.py
+index 551292e..d39fd7a 100644
+--- a/src/lerobot/policies/smolvla/smolvlm_with_expert.py
++++ b/src/lerobot/policies/smolvla/smolvlm_with_expert.py
+@@ -145,6 +145,13 @@ class SmolVLMWithExpertModel(nn.Module):
+         self.attention_mode = attention_mode
+         self.expert_hidden_size = lm_expert_config.hidden_size
+         self.set_requires_grad()
++        # vpsort fp32 fix: the expert is built from the bf16 VLM config, so its trainable weights would be
++        # stored in bf16 and small AdamW updates would be rounded away. Keep every trainable parameter in fp32
++        # (frozen VLM stays bf16); forward() already casts hidden states to each layer's weight dtype, and
++        # training runs under bf16 autocast (--accelerator.mixed_precision=bf16).
++        for params in self.parameters():
++            if params.requires_grad and params.dtype != torch.float32:
++                params.data = params.data.float()
+ 
+     def get_vlm_model(self):
+         return self.vlm.model
